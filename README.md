@@ -2,7 +2,8 @@
 
 📊 A GitHub-style heatmap calendar plugin for Obsidian, showing your daily file creation activity.
 
-![Preview](preview.png)
+<img width="2276" height="766" alt="image" src="https://github.com/user-attachments/assets/f187a22d-845d-470b-8232-a58e247c3640" />
+
 
 ## Features
 
@@ -56,7 +57,7 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/obsidian-heatmap-calendar.git
+git clone https://github.com/XGuider/obsidian-heatmap-calendar.git
 
 # Install dependencies
 npm install
