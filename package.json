@@ -1,0 +1,19 @@
+{
+  "name": "obsidian-heatmap-calendar",
+  "version": "1.0.0",
+  "description": "GitHub-style heatmap showing daily file creation activity",
+  "main": "main.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc -w",
+    "lint": "eslint src --ext ts"
+  },
+  "keywords": ["obsidian", "plugin", "heatmap", "calendar", "productivity", "files", "activity"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "obsidian": "^1.6.0",
+    "typescript": "^5.3.0"
+  }
+}

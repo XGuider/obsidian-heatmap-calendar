@@ -1,0 +1,12 @@
+{
+	"id": "heatmap-calendar",
+	"name": "Heatmap Calendar",
+	"version": "1.0.0",
+	"minAppVersion": "0.16.0",
+	"description": "GitHub-style heatmap showing daily file creation activity in your vault. Visualize your writing habits and productivity.",
+	"author": "Your Name",
+	"authorUrl": "https://github.com/YOUR_USERNAME",
+	"repo": "YOUR_USERNAME/obsidian-heatmap-calendar",
+	"bugsReportUrl": "https://github.com/YOUR_USERNAME/obsidian-heatmap-calendar/issues",
+	"isDesktopOnly": false
+}
